@@ -1,0 +1,13 @@
+[package]
+name = "midnight-dsp"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Pure-Rust zero-allocation DSP, synthesizers, drum machine, effects, FFT, and metering for MidnightDAW"
+
+[features]
+default = ["serde"]
+serde = ["dep:serde"]
+
+[dependencies]
+serde = { workspace = true, optional = true }

@@ -1,0 +1,11 @@
+[package]
+name = "midnight-engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Lock-free real-time audio graph, offline WAV bounce, track freeze, and zero-dev dynamic audio I/O for MidnightDAW"
+
+[dependencies]
+midnight-dsp = { path = "../midnight-dsp" }
+midnight-model = { path = "../midnight-model" }
+libloading = { workspace = true }

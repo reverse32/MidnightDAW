@@ -1,0 +1,17 @@
+/target/
+**/*.rs.bk
+*.pdb
+*.wav
+!crates/**/fixtures/*.wav
+!fixtures/*.wav
+.DS_Store
+Thumbs.db
+scratch/
+out/
+
+# Internal planning, notes & agent docs
+/knowledge/
+/ROADMAP.md
+/TASKS.md
+/PROJECT.md
+/AGENTS.md

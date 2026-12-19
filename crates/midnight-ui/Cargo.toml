@@ -1,0 +1,20 @@
+[package]
+name = "midnight-ui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Perfectionist, 8GB-RAM-friendly Studio GUI for MidnightDAW"
+
+[[bin]]
+name = "midnight-daw"
+path = "src/main.rs"
+
+[dependencies]
+midnight-dsp = { path = "../midnight-dsp" }
+midnight-model = { path = "../midnight-model" }
+midnight-engine = { path = "../midnight-engine" }
+egui = { workspace = true }
+eframe = { workspace = true }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+eframe = { workspace = true, features = ["wayland", "x11"] }

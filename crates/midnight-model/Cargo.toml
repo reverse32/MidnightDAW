@@ -1,0 +1,11 @@
+[package]
+name = "midnight-model"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Project data model, music theory tools, compact i16 audio assets, WAV/MIDI I/O, and demo songs for MidnightDAW"
+
+[dependencies]
+midnight-dsp = { path = "../midnight-dsp" }
+serde = { workspace = true }
+serde_json = { workspace = true }
